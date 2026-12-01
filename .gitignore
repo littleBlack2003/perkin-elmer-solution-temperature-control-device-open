@@ -1,0 +1,13 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+~$*
+*.user
+*.suo
+*.log
+*.swp
+*.bak
+串口设置.txt
+错误日志.txt
+启动诊断.txt
+温度记录_*.csv

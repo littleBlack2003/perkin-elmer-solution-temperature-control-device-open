@@ -1,0 +1,7 @@
+* text=auto
+*.SLDPRT binary
+*.SLDASM binary
+*.SLDDRW binary
+*.step binary
+*.pdf binary
+*.png binary
